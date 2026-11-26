@@ -1,5 +1,7 @@
-olá, tudo certo? fica à vontade.
+# Otávio Esteves
 
-hello, how are you? make yourself at home.
+Olá, tudo certo? Aqui estão meus projetos em Android, web, IA local e desenvolvimento de jogos.
 
-sobre mim / about me: https://otavio-esteves.github.io/otavio-esteves/
+Hello! Here are my projects in Android, web development, local AI, and games.
+
+[Portfólio / Portfolio](https://otavio-esteves.github.io/otavio-esteves/)
