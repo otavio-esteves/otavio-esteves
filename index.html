@@ -1,451 +1,40 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="pt-BR">
 <head>
-  <meta charset="UTF-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Otávio Esteves — Software, Automação e IA Local</title>
-  <meta name="description" content="Portfólio de Otávio Esteves: desenvolvimento de software, automação, aplicações web e mobile, arquitetura de sistemas e inteligência artificial local." />
-  <meta name="author" content="Otávio Esteves" />
-  <meta name="robots" content="index, follow" />
-  <meta name="theme-color" content="#000000" />
-
-  <link rel="canonical" href="https://otavio-esteves.github.io/otavio-esteves/" />
-
-
-
+  <meta name="description" content="Portfólio de Otávio Esteves. Aplicações Android e web, automação, IA local e desenvolvimento de jogos em Godot.">
+  <meta name="author" content="Otávio Esteves">
+  <meta name="theme-color" content="#000000">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Otávio Esteves — Software, Automação e IA Local">
+  <meta property="og:description" content="Projetos em Android, web, IA local e desenvolvimento de jogos em Godot.">
+  <meta property="og:url" content="https://otavio-esteves.github.io/otavio-esteves/">
+  <meta property="og:image" content="https://otavio-esteves.github.io/otavio-esteves/assets/projects/wave-jabuticabeiras.webp">
+  <meta property="og:image:alt" content="Um Gol branco passando pela padaria da Rua das Jabuticabeiras, no Wave.">
+  <link rel="canonical" href="https://otavio-esteves.github.io/otavio-esteves/">
+  <link rel="stylesheet" href="styles.css">
+  <script src="portfolio.js" defer></script>
   <script type="application/ld+json">
   {
     "@context": "https://schema.org",
     "@type": "Person",
     "name": "Otávio Esteves",
     "url": "https://otavio-esteves.github.io/otavio-esteves/",
-    "jobTitle": "Desenvolvedor de Software",
-    "sameAs": [
-      "https://github.com/otavio-esteves"
-    ],
-    "knowsAbout": [
-      "Desenvolvimento de software",
-      "Arquitetura de software",
-      "Laravel",
-      "Kotlin",
-      "Android",
-      "Docker",
-      "Inteligência artificial local",
-      "Automação de processos"
-    ]
+    "jobTitle": "Desenvolvedor de software",
+    "sameAs": ["https://github.com/otavio-esteves"],
+    "knowsAbout": ["Kotlin", "Android", "Laravel", "Godot", "Inteligência artificial local", "Automação de processos"]
   }
   </script>
-
-  <!-- Google Fonts: Roboto & Google Sans fallbacks -->
-  <link rel="preconnect" href="https://fonts.googleapis.com" />
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@300;400&display=swap" rel="stylesheet" />
-
-  <style>
-    *, *::before, *::after {
-      box-sizing: border-box;
-      margin: 0;
-      padding: 0;
-    }
-
-    :root {
-      --black: #000000;
-      --white: #ffffff;
-      --gray-dim: #444444;
-      --gray-mid: #888888;
-      --gray-light: #cccccc;
-      --font-google: "Google Sans", "Product Sans", "Roboto", -apple-system, BlinkMacSystemFont, sans-serif;
-    }
-
-    html {
-      background-color: var(--black);
-      color: var(--white);
-      font-family: var(--font-google);
-      font-size: 15px;
-      font-weight: 300;
-      line-height: 1.6;
-      scroll-behavior: smooth;
-      -webkit-font-smoothing: antialiased;
-      -moz-osx-font-smoothing: grayscale;
-    }
-
-    body {
-      background-color: var(--black);
-      color: var(--white);
-      overflow-x: hidden;
-    }
-
-    ::selection {
-      background: var(--white);
-      color: var(--black);
-    }
-
-    a {
-      color: inherit;
-      text-decoration: none;
-      transition: opacity 0.2s ease;
-    }
-
-    a:hover {
-      opacity: 0.5;
-    }
-
-    a:focus-visible,
-    button:focus-visible {
-      outline: 2px solid var(--white);
-      outline-offset: 6px;
-    }
-
-    .sr-only {
-      position: absolute;
-      width: 1px;
-      height: 1px;
-      padding: 0;
-      margin: -1px;
-      overflow: hidden;
-      clip: rect(0, 0, 0, 0);
-      white-space: nowrap;
-      border: 0;
-    }
-
-    /* NAVBAR: LINKS SUPERIORES TOTALMENTE CENTRALIZADOS */
-    .navbar {
-      position: fixed;
-      top: 0;
-      left: 0;
-      right: 0;
-      width: 100%;
-      z-index: 100;
-      padding: 1.75rem 2rem;
-      display: flex;
-      justify-content: center;
-      align-items: center;
-      background: rgba(0, 0, 0, 0.8);
-      backdrop-filter: blur(14px);
-      -webkit-backdrop-filter: blur(14px);
-      font-size: 0.85rem;
-      font-weight: 400;
-      letter-spacing: 0.06em;
-    }
-
-    .navbar nav {
-      display: flex;
-      justify-content: center;
-      align-items: center;
-      margin: 0 auto;
-      width: 100%;
-      max-width: 1100px;
-    }
-
-    .nav-links {
-      display: flex;
-      gap: 3rem;
-      align-items: center;
-      justify-content: center;
-      list-style: none;
-      margin: 0 auto;
-      padding: 0;
-    }
-
-    .nav-links a {
-      color: var(--gray-mid);
-      text-transform: lowercase;
-      letter-spacing: 0.08em;
-      transition: color 0.2s ease, opacity 0.2s ease;
-    }
-
-    .nav-links a:hover,
-    .nav-links a.active {
-      color: var(--white);
-      opacity: 1;
-    }
-
-    /* CONTAINER GERAL */
-    .main-container {
-      max-width: 1100px;
-      margin: 0 auto;
-      padding: 0 2rem;
-    }
-
-    h1, h2, h3, h4, h5, h6 {
-      font-weight: 400;
-    }
-
-    /* SEÇÕES COM ROLAGEM LIVRE E FLUÍDA TOTALMENTE CENTRALIZADAS */
-    .section-view {
-      min-height: 85vh;
-      display: flex;
-      flex-direction: column;
-      justify-content: center;
-      align-items: center;
-      text-align: center;
-      padding: 6rem 0;
-      position: relative;
-      scroll-margin-top: 5rem;
-    }
-
-    /* ANIMAÇÃO DE ENTRADA SUAVE */
-    .reveal-content {
-      opacity: 0;
-      transform: translateY(20px);
-      transition: opacity 0.7s cubic-bezier(0.16, 1, 0.3, 1), transform 0.7s cubic-bezier(0.16, 1, 0.3, 1);
-      display: flex;
-      flex-direction: column;
-      align-items: center;
-      text-align: center;
-      width: 100%;
-    }
-
-    .reveal-content.is-visible {
-      opacity: 1;
-      transform: translateY(0);
-    }
-
-    /* HERO INICIAL: NOME E SUBTÍTULO CENTRALIZADOS */
-    .hero-view {
-      min-height: 100vh;
-      display: flex;
-      flex-direction: column;
-      justify-content: center;
-      align-items: center;
-      text-align: center;
-      padding: 4.5rem 0 0 0;
-      scroll-margin-top: 5rem;
-    }
-
-    .hero-view .reveal-content {
-      display: flex;
-      flex-direction: column;
-      align-items: center;
-      text-align: center;
-      width: 100%;
-    }
-
-    .hero-title {
-      font-size: clamp(2rem, 7.5vw, 6.5rem);
-      font-weight: 400;
-      letter-spacing: -0.01em;
-      line-height: 1;
-      text-transform: uppercase;
-      text-align: center;
-      white-space: nowrap;
-      margin-bottom: 1.5rem;
-      max-width: 100%;
-    }
-
-    .hero-subtitle {
-      font-size: clamp(0.95rem, 1.8vw, 1.35rem);
-      font-weight: 300;
-      letter-spacing: 0.08em;
-      text-transform: lowercase;
-      color: var(--gray-light);
-      text-align: center;
-      display: inline-flex;
-      align-items: baseline;
-      justify-content: center;
-      white-space: nowrap;
-    }
-
-    .typed-word {
-      display: inline;
-    }
-
-    /* TÍTULOS E CONTEÚDO (TIPOGRAFIA LEVE E CENTRALIZADA) */
-    .slide-headline {
-      font-size: clamp(2.5rem, 6vw, 5.2rem);
-      font-weight: 400;
-      letter-spacing: -0.01em;
-      line-height: 1.05;
-      text-transform: uppercase;
-      margin-bottom: 1.25rem;
-      text-align: center;
-    }
-
-    .slide-stack {
-      font-size: 0.85rem;
-      font-weight: 300;
-      letter-spacing: 0.08em;
-      text-transform: uppercase;
-      color: var(--gray-mid);
-      margin-bottom: 2rem;
-      text-align: center;
-    }
-
-    .slide-desc {
-      font-size: clamp(1.2rem, 2.2vw, 1.75rem);
-      font-weight: 300;
-      color: var(--white);
-      max-width: 820px;
-      line-height: 1.5;
-      margin-bottom: 1.75rem;
-      letter-spacing: -0.01em;
-      text-align: center;
-      margin-left: auto;
-      margin-right: auto;
-    }
-
-    .slide-details {
-      font-size: 0.95rem;
-      font-weight: 300;
-      color: var(--gray-light);
-      line-height: 1.8;
-      max-width: 720px;
-      margin-bottom: 2.75rem;
-      text-align: center;
-      margin-left: auto;
-      margin-right: auto;
-    }
-
-    .slide-actions {
-      display: flex;
-      flex-wrap: wrap;
-      gap: 2.5rem;
-      align-items: center;
-      justify-content: center;
-    }
-
-    .action-link {
-      font-size: 0.85rem;
-      font-weight: 400;
-      text-transform: uppercase;
-      letter-spacing: 0.1em;
-      color: var(--white);
-      text-decoration: underline;
-      text-underline-offset: 6px;
-      cursor: pointer;
-      background: none;
-      border: none;
-      font-family: inherit;
-      padding: 0;
-      transition: opacity 0.2s ease;
-    }
-
-    .action-link:hover {
-      opacity: 0.5;
-    }
-
-    /* STACK GRID */
-    .stack-grid {
-      display: grid;
-      grid-template-columns: repeat(2, 1fr);
-      gap: 2.25rem 2.5rem;
-      max-width: 820px;
-      width: 100%;
-      margin: 2.5rem auto 0 auto;
-      text-align: center;
-    }
-
-    .stack-card {
-      display: flex;
-      flex-direction: column;
-      align-items: center;
-      gap: 0.35rem;
-      text-align: center;
-    }
-
-    .stack-card-cat {
-      color: var(--gray-mid);
-      text-transform: uppercase;
-      font-size: 0.75rem;
-      letter-spacing: 0.12em;
-      font-weight: 400;
-    }
-
-    .stack-card-val {
-      color: var(--white);
-      font-size: 0.95rem;
-      font-weight: 300;
-      line-height: 1.6;
-    }
-
-    /* RESPONSIVIDADE */
-    @media (max-width: 768px) {
-      .navbar {
-        padding: 1.25rem 0.75rem;
-      }
-      .nav-links {
-        gap: clamp(0.75rem, 3.5vw, 1.5rem);
-        justify-content: center;
-        width: 100%;
-      }
-      .main-container {
-        padding: 0 1.25rem;
-      }
-      .section-view {
-        padding: 5rem 0;
-        min-height: auto;
-      }
-      .hero-view {
-        min-height: 85vh;
-        padding: 4rem 0 0 0;
-      }
-      .stack-grid {
-        grid-template-columns: 1fr;
-        gap: 1.75rem;
-        margin-top: 2rem;
-      }
-    }
-
-    @media (prefers-reduced-motion: reduce) {
-      html {
-        scroll-behavior: auto;
-      }
-
-      .reveal-content {
-        opacity: 1;
-        transform: none;
-        transition: none;
-      }
-
-      a,
-      .nav-links a,
-      .action-link {
-        transition: none;
-      }
-    }
-
-    @media print {
-      body {
-        background: #ffffff;
-        color: #000000;
-        font-size: 10pt;
-      }
-      .navbar {
-        display: none;
-      }
-      .main-container {
-        padding: 0;
-      }
-      .section-view {
-        min-height: auto;
-        padding: 2rem 0;
-        page-break-inside: avoid;
-      }
-      .reveal-content {
-        opacity: 1 !important;
-        transform: none !important;
-      }
-      a {
-        color: #000000;
-        text-decoration: none;
-      }
-      .stack-card-cat {
-        color: #555555;
-      }
-      .stack-card-val {
-        color: #000000;
-      }
-    }
-  </style>
 </head>
-
 <body>
+  <a class="skip-link" href="#conteudo">Pular para o conteúdo</a>
 
-  <!-- NAVBAR: LINKS SUPERIORES CENTRALIZADOS -->
   <header class="navbar">
     <nav aria-label="Navegação principal">
       <ul class="nav-links">
-        <li><a href="#inicio">início</a></li>
+        <li><a href="#inicio" aria-current="location">início</a></li>
         <li><a href="#sobre">sobre</a></li>
         <li><a href="#projetos">projetos</a></li>
         <li><a href="#experiencia">experiência</a></li>
@@ -454,240 +43,199 @@
     </nav>
   </header>
 
-  <main class="main-container">
+  <main class="main-container" id="conteudo" tabindex="-1">
+    <section class="hero-view" id="inicio" aria-labelledby="nome">
+      <h1 class="hero-title" id="nome">Otávio Esteves</h1>
+      <p class="hero-subtitle">
+        <span class="sr-only">desenvolvedor de software, automação, Android, sistemas locais e café</span>
+        <span aria-hidden="true">desenvolvedor de <span class="typed-word" id="typed-word">software</span></span>
+      </p>
+    </section>
 
-    <!-- HERO INICIAL: NOME E SUBTÍTULO CENTRALIZADOS -->
-    <section class="hero-view" id="inicio">
-      <div class="reveal-content">
-        <h1 class="hero-title">OTÁVIO ESTEVES</h1>
-        <p class="hero-subtitle">
-          <span class="sr-only">desenvolvedor de software, automação, android, sistemas locais e café</span>
-          <span aria-hidden="true">desenvolvedor de&nbsp;<span class="typed-word" id="typedWord">software</span></span>
-        </p>
+    <section class="section-view" id="sobre" aria-labelledby="sobre-titulo">
+      <h2 class="slide-headline" id="sobre-titulo">Sobre</h2>
+      <p class="slide-desc">Desenvolvimento de software com foco em arquitetura, automação, aplicações web e Android e inteligência artificial local.</p>
+      <p class="slide-details">Sou formado em Análise e Desenvolvimento de Sistemas pelo Instituto Federal de Goiás (IFG). Nos meus projetos, também exploro desenvolvimento de jogos em Godot.</p>
+      <div class="slide-actions">
+        <a class="action-link" href="#projetos">Ver projetos</a>
       </div>
     </section>
 
-    <!-- SOBRE -->
-    <section class="section-view" id="sobre">
-      <div class="reveal-content">
-        <h2 class="slide-headline">SOBRE</h2>
-        <p class="slide-desc">
-          Desenvolvimento de software com foco em arquitetura, automação, aplicações web e mobile e inteligência artificial local.
-        </p>
-        <p class="slide-details">
-          Graduado em Análise e Desenvolvimento de Sistemas pelo Instituto Federal de Goiás (IFG). Formação contínua em arquitetura de software, resiliência de sistemas e construção de produtos orientados a problemas reais.
-        </p>
+    <section class="projects" id="projetos" aria-labelledby="projetos-titulo">
+      <header class="projects-header">
+        <h2 class="slide-headline" id="projetos-titulo">Projetos</h2>
+        <nav aria-label="Projetos em destaque">
+          <ul class="project-index" role="list">
+            <li><a href="#contracts">Contracts</a></li>
+            <li><a href="#news">News</a></li>
+            <li><a href="#tasks">Tasks</a></li>
+            <li><a href="#finances">Finances</a></li>
+            <li><a href="#orion">O.R.I.O.N.</a></li>
+            <li><a href="#wave">Wave</a></li>
+          </ul>
+        </nav>
+      </header>
+
+      <article class="project" id="contracts">
+        <h3 class="project-title">Contracts</h3>
+        <p class="slide-stack">Laravel · Livewire · MySQL</p>
+        <p class="slide-desc">Colaboração em um sistema de gestão de contratos.</p>
+        <p class="slide-details">O sistema reúne cadastro, acompanhamento de vigência, aditivos, histórico de auditoria e relatórios exportáveis.</p>
+        <div class="gallery">
+          <figure>
+            <a href="assets/projects/contracts.webp" aria-label="Ampliar captura do painel do Contracts">
+              <img src="assets/projects/contracts.webp" alt="Painel do Contracts com indicadores de vigência e prazos de contratos fictícios." width="1440" height="900" loading="lazy">
+            </a>
+            <figcaption>Painel de acompanhamento · Dados de demonstração</figcaption>
+          </figure>
+        </div>
         <div class="slide-actions">
-          <a href="#projetos" class="action-link">ver projetos</a>
+          <a class="action-link" href="https://github.com/valdir-fernando/Contracts">GitHub / Contracts</a>
         </div>
-      </div>
-    </section>
+      </article>
 
-    <!-- PROJETOS: TASKS -->
-    <section class="section-view" id="projetos">
-      <div class="reveal-content">
-        <h2 class="slide-headline">TASKS</h2>
-        <p class="slide-stack">PHP 8.2+ · LARAVEL 12 · LIVEWIRE 3 · POSTGRESQL · DOCKER</p>
-        <p class="slide-desc">
-          Gestão de equipes, categorias e demandas estruturada em Clean Architecture pragmática.
-        </p>
-        <p class="slide-details">
-          Separação estrita de camadas (Application, Domain, Infrastructure com contratos Eloquent), PostgreSQL 18 e integração contínua automatizada.
-        </p>
+      <article class="project" id="news">
+        <h3 class="project-title">News</h3>
+        <p class="slide-stack">Laravel · PostgreSQL · Ollama · RSS</p>
+        <p class="slide-desc">Agregador de notícias com resumos e fontes rastreáveis.</p>
+        <p class="slide-details">Publica um resumo diário por IA com referências para as matérias originais e inclui revisão editorial de sínteses individuais.</p>
+        <div class="gallery">
+          <figure>
+            <a href="assets/projects/news.webp" aria-label="Ampliar captura do resumo diário do News">
+              <img src="assets/projects/news.webp" alt="Página do News mostrando um resumo diário com referências a matérias fictícias." width="1152" height="830" loading="lazy">
+            </a>
+            <figcaption>Resumo diário · Conteúdo de demonstração</figcaption>
+          </figure>
+        </div>
         <div class="slide-actions">
-          <a href="https://github.com/otavio-esteves/Tasks" target="_blank" rel="noopener noreferrer" class="action-link">github / tasks</a>
+          <a class="action-link" href="https://github.com/otavio-esteves/News">GitHub / News</a>
         </div>
-      </div>
-    </section>
+      </article>
 
-    <!-- PROJETOS: O.R.I.O.N. -->
-    <section class="section-view" id="orion">
-      <div class="reveal-content">
-        <h2 class="slide-headline">O.R.I.O.N.</h2>
-        <p class="slide-stack">LINUX · DOCKER-FIRST · LOCAL AI · ADRS</p>
-        <p class="slide-desc">
-          Agente pessoal para Android orientado a IA local, automação e orquestração de tarefas.
-        </p>
-        <p class="slide-details">
-          Projeto Docker-first com foco em execução local, decisões arquiteturais documentadas, integração com modelos de IA e evolução orientada por testes e benchmarks.
-        </p>
+      <article class="project" id="tasks">
+        <h3 class="project-title">Tasks</h3>
+        <p class="slide-stack">Laravel · Livewire · PostgreSQL · Docker</p>
+        <p class="slide-desc">Gestão de demandas por equipe e categoria.</p>
+        <p class="slide-details">Organiza tarefas, checklists e relatórios. Os casos de uso ficam em uma camada própria, com a interface em Livewire e a persistência via Eloquent.</p>
+        <div class="gallery">
+          <figure>
+            <a href="assets/projects/tasks.webp" aria-label="Ampliar captura do painel do Tasks">
+              <img src="assets/projects/tasks.webp" alt="Painel do Tasks com tarefas, categorias e status de uma equipe de demonstração." width="1152" height="736" loading="lazy">
+            </a>
+            <figcaption>Painel da equipe · Dados de demonstração</figcaption>
+          </figure>
+        </div>
         <div class="slide-actions">
-          <a href="https://github.com/otavio-esteves/O.R.I.O.N" target="_blank" rel="noopener noreferrer" class="action-link">github / o.r.i.o.n</a>
+          <a class="action-link" href="https://github.com/otavio-esteves/Tasks">GitHub / Tasks</a>
         </div>
-      </div>
-    </section>
+      </article>
 
-    <!-- PROJETOS: FINANCES -->
-    <section class="section-view" id="finances">
-      <div class="reveal-content">
-        <h2 class="slide-headline">FINANCES</h2>
-        <p class="slide-stack">KOTLIN · JETPACK COMPOSE · ROOM · OFFLINE-FIRST</p>
-        <p class="slide-desc">
-          Controle financeiro pessoal nativo e offline-first, com dados armazenados localmente no dispositivo.
-        </p>
-        <p class="slide-details">
-          Arquitetura desacoplada em camadas (UI, Presentation, Domain e Data), interface em Jetpack Compose e persistência local com Room Database.
-        </p>
+      <article class="project" id="finances">
+        <h3 class="project-title">Finances</h3>
+        <p class="slide-stack">Kotlin · Jetpack Compose · Room · OCR local</p>
+        <p class="slide-desc">Controle financeiro pessoal que funciona offline no Android.</p>
+        <p class="slide-details">Importa faturas e extratos em CSV, OFX e PDF. O app sugere categorias no aparelho e permite revisar os lançamentos antes de salvar.</p>
+        <div class="gallery gallery--phones">
+          <figure>
+            <a href="assets/projects/finances-inicio.webp" aria-label="Ampliar captura da visão mensal do Finances">
+              <img src="assets/projects/finances-inicio.webp" alt="Visão mensal do Finances com saldo e despesas por categoria em um extrato de exemplo." width="576" height="1280" loading="lazy">
+            </a>
+            <figcaption>Visão mensal</figcaption>
+          </figure>
+          <figure>
+            <a href="assets/projects/finances-revisao.webp" aria-label="Ampliar captura da revisão de importação do Finances">
+              <img src="assets/projects/finances-revisao.webp" alt="Revisão dos nove lançamentos de um extrato fictício, com os totais de receitas e despesas." width="576" height="1280" loading="lazy">
+            </a>
+            <figcaption>Revisão da importação</figcaption>
+          </figure>
+        </div>
         <div class="slide-actions">
-          <a href="https://github.com/otavio-esteves/Finances" target="_blank" rel="noopener noreferrer" class="action-link">github / finances</a>
+          <a class="action-link" href="https://github.com/otavio-esteves/Finances">GitHub / Finances</a>
         </div>
-      </div>
-    </section>
+      </article>
 
-    <!-- EXPERIÊNCIA & STACK -->
-    <section class="section-view" id="experiencia">
-      <div class="reveal-content">
-        <h2 class="slide-headline">EXPERIÊNCIA & STACK</h2>
-        <p class="slide-desc">
-          Prefeitura Municipal · Setor de Compras e Licitações.
-        </p>
-        <p class="slide-details">
-          Automação de processos administrativos, conformidade e engenharia de software aplicada à gestão pública.
-        </p>
-        <div class="stack-grid">
-          <div class="stack-card">
-            <span class="stack-card-cat">Backend & Web</span>
-            <span class="stack-card-val">PHP 8.2+, Laravel (11/12), Livewire 3, Blade, APIs RESTful</span>
-          </div>
-          <div class="stack-card">
-            <span class="stack-card-cat">Android & Mobile</span>
-            <span class="stack-card-val">Kotlin, Jetpack Compose, Room Database, Offline-First</span>
-          </div>
-          <div class="stack-card">
-            <span class="stack-card-cat">Dados & Cache</span>
-            <span class="stack-card-val">PostgreSQL, MySQL, Redis, Eloquent ORM</span>
-          </div>
-          <div class="stack-card">
-            <span class="stack-card-cat">Engenharia & Ambiente</span>
-            <span class="stack-card-val">Linux (Debian), Docker, Clean Architecture, ADRs, Shell Scripting, Git</span>
-          </div>
-        </div>
-      </div>
-    </section>
-
-    <!-- CONTATO -->
-    <section class="section-view" id="contato">
-      <div class="reveal-content">
-        <h2 class="slide-headline">VAMOS CONVERSAR</h2>
-        <p class="slide-desc" style="margin-bottom: 2.25rem;">
-          otaviob925@gmail.com
-        </p>
+      <article class="project" id="orion">
+        <h3 class="project-title">O.R.I.O.N.</h3>
+        <p class="slide-stack">Kotlin · Room · llama.cpp · Android Binder</p>
+        <p class="slide-desc">Assistente pessoal experimental para Android.</p>
+        <p class="slide-details">Inclui voz sob demanda, memória no aparelho e organização de tarefas. A inferência local via llama.cpp está em fase de qualificação.</p>
         <div class="slide-actions">
-          <button type="button" class="action-link" onclick="copyEmail()" id="copyBtn">copiar e-mail</button>
-          <a href="mailto:otaviob925@gmail.com" class="action-link">enviar mensagem</a>
-          <a href="https://wa.me/556298321465" target="_blank" rel="noopener noreferrer" class="action-link">whatsapp</a>
-          <a href="https://github.com/otavio-esteves" target="_blank" rel="noopener noreferrer" class="action-link">github</a>
+          <a class="action-link" href="https://github.com/otavio-esteves/O.R.I.O.N">GitHub / O.R.I.O.N.</a>
+          <a class="action-link" href="https://github.com/otavio-esteves/O.R.I.O.N/blob/main/docs/qualification/F5-RuntimeGate.md">Qualificação da inferência</a>
         </div>
+      </article>
+
+      <article class="project" id="wave">
+        <h3 class="project-title">Wave</h3>
+        <p class="slide-stack">Godot · GDScript · Jolt</p>
+        <p class="slide-desc">Jogo de direção arcade em uma cidade brasileira fictícia.</p>
+        <p class="slide-details">A Rua das Jabuticabeiras reúne padaria, oficina, sobrados e vista para a serra. O Gol tem câmera de cabine, e a Vila das Figueiras reúne provas contra o relógio.</p>
+        <div class="gallery gallery--wave">
+          <figure>
+            <a href="assets/projects/wave-jabuticabeiras.webp" aria-label="Ampliar captura da Rua das Jabuticabeiras">
+              <img src="assets/projects/wave-jabuticabeiras.webp" alt="Gol branco em terceira pessoa ao lado da padaria com toldo listrado na Rua das Jabuticabeiras." width="1280" height="720" loading="lazy">
+            </a>
+            <figcaption>Rua das Jabuticabeiras</figcaption>
+          </figure>
+          <figure>
+            <a href="assets/projects/wave-mirante.webp" aria-label="Ampliar captura do mirante no Wave">
+              <img src="assets/projects/wave-mirante.webp" alt="Gol parado próximo ao muro do mirante, com árvores e encostas ao fundo." width="1280" height="720" loading="lazy">
+            </a>
+            <figcaption>Vista da serra no mirante</figcaption>
+          </figure>
+          <figure>
+            <a href="assets/projects/wave-cabine.webp" aria-label="Ampliar captura da cabine do Gol no Wave">
+              <img src="assets/projects/wave-cabine.webp" alt="Volante e painel do Gol em primeiro plano, com uma faixa de pedestres na rua à frente." width="853" height="480" loading="lazy">
+            </a>
+            <figcaption>Cabine do Gol</figcaption>
+          </figure>
+        </div>
+        <div class="slide-actions">
+          <a class="action-link" href="https://github.com/otavio-esteves/Wave">GitHub / Wave</a>
+          <a class="action-link" href="https://github.com/otavio-esteves/Wave/blob/7e777a63610943402e89e92397e240ae41ec9ee9/docs/development-results/2026-11-22/baixada-do-arroio/README.md">Vila das Figueiras</a>
+        </div>
+      </article>
+
+      <div class="more-projects">
+        <h3>Outros projetos</h3>
+        <ul class="other-projects" role="list">
+          <li><a href="https://github.com/otavio-esteves/languages">Idiomas</a><span>App de inglês com trilha de leitura e escrita em desenvolvimento.</span></li>
+          <li><a href="https://github.com/otavio-esteves/ruptura">Ruptura</a><span>Jogo de ação 2D em pixel art com uma missão jogável.</span></li>
+        </ul>
+        <a class="action-link" href="https://github.com/otavio-esteves?tab=repositories">Todos os repositórios</a>
       </div>
     </section>
 
+    <section class="section-view" id="experiencia" aria-labelledby="experiencia-titulo">
+      <h2 class="slide-headline" id="experiencia-titulo">Experiência &amp; stack</h2>
+      <p class="slide-desc">Prefeitura Municipal · Setor de Compras e Licitações</p>
+      <p class="slide-details">Automação de processos administrativos e desenvolvimento de software aplicado à gestão pública.</p>
+      <dl class="stack-grid">
+        <div><dt>Backend &amp; Web</dt><dd>PHP, Laravel, Livewire, Vue, PostgreSQL</dd></div>
+        <div><dt>Android &amp; IA local</dt><dd>Kotlin, Jetpack Compose, Room, Ollama</dd></div>
+        <div><dt>Jogos</dt><dd>Godot, GDScript</dd></div>
+        <div><dt>Engenharia &amp; Ambiente</dt><dd>Linux, Docker, Git</dd></div>
+      </dl>
+    </section>
+
+    <section class="section-view contact" id="contato" aria-labelledby="contato-titulo">
+      <h2 class="slide-headline" id="contato-titulo">Vamos conversar</h2>
+      <p class="slide-desc"><a id="contact-email" href="mailto:otaviob925@gmail.com">otaviob925@gmail.com</a></p>
+      <div class="slide-actions">
+        <button class="action-link" type="button" id="copy-email" hidden>Copiar e-mail</button>
+        <a class="action-link" href="mailto:otaviob925@gmail.com">Enviar mensagem</a>
+        <a class="action-link" href="https://wa.me/556298321465">WhatsApp</a>
+        <a class="action-link" href="https://github.com/otavio-esteves">GitHub</a>
+      </div>
+      <p class="sr-only" id="copy-status" role="status"></p>
+    </section>
   </main>
 
-  <script>
-    const reveals = document.querySelectorAll('.reveal-content');
-    const prefersReducedMotion = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
-
-    if (prefersReducedMotion || !('IntersectionObserver' in window)) {
-      reveals.forEach(el => el.classList.add('is-visible'));
-    } else {
-      const observer = new IntersectionObserver((entries) => {
-        entries.forEach(entry => {
-          if (entry.isIntersecting) {
-            entry.target.classList.add('is-visible');
-            observer.unobserve(entry.target);
-          }
-        });
-      }, {
-        threshold: 0.2
-      });
-
-      reveals.forEach(el => observer.observe(el));
-    }
-
-    const sections = document.querySelectorAll('section[id]');
-    const navLinks = document.querySelectorAll('.nav-links a');
-
-    function updateActiveNav() {
-      let current = 'inicio';
-
-      sections.forEach(section => {
-        const sectionTop = section.offsetTop - 180;
-        if (window.scrollY >= sectionTop) {
-          current = section.getAttribute('id');
-        }
-      });
-
-      let activeTarget = (current === 'orion' || current === 'finances') ? 'projetos' : current;
-
-      if ((window.innerHeight + window.scrollY) >= document.documentElement.scrollHeight - 40) {
-        activeTarget = 'contato';
-      }
-
-      navLinks.forEach(link => {
-        const isActive = link.getAttribute('href') === `#${activeTarget}`;
-        link.classList.toggle('active', isActive);
-        if (isActive) {
-          link.setAttribute('aria-current', 'page');
-        } else {
-          link.removeAttribute('aria-current');
-        }
-      });
-    }
-
-    window.addEventListener('scroll', updateActiveNav, { passive: true });
-    updateActiveNav();
-
-    const typedWord = document.getElementById('typedWord');
-    const typingTerms = ['software', 'automação', 'android', 'sistemas locais', 'café'];
-
-    const sleep = (ms) => new Promise(resolve => setTimeout(resolve, ms));
-
-    async function runTypingLoop() {
-      if (!typedWord || prefersReducedMotion) return;
-
-      let currentIndex = 0;
-
-      while (true) {
-        await sleep(1800);
-
-        while (typedWord.textContent.length > 0) {
-          typedWord.textContent = typedWord.textContent.slice(0, -1);
-          await sleep(50);
-        }
-
-        await sleep(250);
-
-        currentIndex = (currentIndex + 1) % typingTerms.length;
-        const nextTerm = typingTerms[currentIndex];
-
-        for (const char of nextTerm) {
-          typedWord.textContent += char;
-          await sleep(90);
-        }
-      }
-    }
-
-    runTypingLoop();
-
-    async function copyEmail() {
-      const email = 'otaviob925@gmail.com';
-      const btn = document.getElementById('copyBtn');
-      if (!btn) return;
-      const original = btn.textContent;
-
-      try {
-        await navigator.clipboard.writeText(email);
-        btn.textContent = 'e-mail copiado';
-      } catch {
-        window.location.href = `mailto:${email}`;
-        btn.textContent = 'abrindo e-mail';
-      }
-
-      setTimeout(() => {
-        btn.textContent = original;
-      }, 2000);
-    }
-  </script>
-
+  <dialog class="image-viewer" aria-label="Visualização de imagem">
+    <form class="image-viewer-controls" method="dialog">
+      <button class="image-viewer-close" type="submit" aria-label="Fechar imagem" autofocus>×</button>
+    </form>
+    <div class="image-viewer-content"></div>
+  </dialog>
 </body>
 </html>
