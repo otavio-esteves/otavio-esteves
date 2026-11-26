@@ -258,20 +258,8 @@ main > section,
   margin: 2.25rem auto 0;
 }
 
-.gallery--wave,
 .gallery--phones {
   grid-template-columns: repeat(2, minmax(0, 1fr));
-}
-
-.gallery--wave {
-  width: min(100%, 68rem);
-}
-
-.gallery--wave figure:first-child {
-  grid-column: 1 / -1;
-}
-
-.gallery--phones {
   width: min(100%, 37rem);
   gap: clamp(.7rem, 3.5vw, 2.4rem);
 }
@@ -451,7 +439,6 @@ html:has(.image-viewer[open]) {
 }
 
 @media (max-width: 34rem) {
-  .gallery--wave,
   .other-projects,
   .stack-grid {
     grid-template-columns: 1fr;

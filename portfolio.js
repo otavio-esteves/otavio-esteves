@@ -72,6 +72,7 @@ if (typeof imageViewer.showModal === 'function') {
       const image = link.querySelector('img').cloneNode();
       image.loading = 'eager';
       image.src = link.href;
+      image.style.borderRadius = getComputedStyle(link).borderRadius;
       activeThumbnail = link;
       imageViewerContent.replaceChildren(image);
       imageViewer.showModal();
