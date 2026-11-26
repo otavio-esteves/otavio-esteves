@@ -248,20 +248,39 @@ main > section,
 }
 
 .project {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr);
+  align-items: center;
+  gap: clamp(1.65rem, 4.5vw, 4rem);
   padding-block: clamp(3rem, 6vw, 5.75rem);
+  text-align: left;
+}
+
+.project-copy {
+  max-width: 40rem;
+}
+
+.project-copy .slide-desc,
+.project-copy .slide-details {
+  margin-inline: 0;
+}
+
+.project-copy .slide-actions {
+  justify-content: flex-start;
 }
 
 .gallery {
   display: grid;
+  justify-self: center;
   width: min(100%, 58rem);
   gap: 1rem;
-  margin: 2.25rem auto 0;
+  text-align: center;
 }
 
 .gallery--phones {
   grid-template-columns: repeat(2, minmax(0, 1fr));
-  width: min(100%, 37rem);
-  gap: clamp(.7rem, 3.5vw, 2.4rem);
+  width: min(100%, 32rem);
+  gap: clamp(.7rem, 3vw, 1.6rem);
 }
 
 .gallery a {
@@ -411,6 +430,16 @@ html:has(.image-viewer[open]) {
   text-underline-offset: .24em;
 }
 
+@media (min-width: 54rem) {
+  .project {
+    grid-template-columns: minmax(0, 2fr) minmax(0, 3fr);
+  }
+
+  .project-copy:only-child {
+    grid-column: 1 / -1;
+  }
+}
+
 @media (max-width: 48rem) {
   .navbar {
     padding: 1.15rem .7rem;
@@ -427,10 +456,6 @@ html:has(.image-viewer[open]) {
   .section-view {
     min-height: auto;
     padding-block: 4.5rem;
-  }
-
-  .gallery {
-    margin-top: 1.7rem;
   }
 
   .slide-actions {
@@ -486,6 +511,7 @@ html:has(.image-viewer[open]) {
   }
 
   .project {
+    display: block;
     padding-block: 1rem;
     break-inside: avoid;
   }
