@@ -270,35 +270,22 @@ main > section,
 }
 
 .gallery {
-  display: grid;
   justify-self: center;
-  width: min(100%, 58rem);
-  gap: 1rem;
+  width: min(100%, 42rem);
   text-align: center;
-}
-
-.gallery--phones {
-  grid-template-columns: repeat(2, minmax(0, 1fr));
-  width: min(100%, 32rem);
-  gap: clamp(.7rem, 3vw, 1.6rem);
 }
 
 .gallery a {
   display: block;
   border-radius: .65rem;
-  overflow: hidden;
-  background: #080808;
   cursor: zoom-in;
-}
-
-.gallery--phones a {
-  border-radius: clamp(.65rem, 2vw, 1.25rem);
 }
 
 .gallery img {
   display: block;
   width: 100%;
   height: auto;
+  border-radius: inherit;
 }
 
 .gallery figcaption {
