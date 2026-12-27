@@ -11,7 +11,7 @@
   --white: #fff;
   --gray-mid: #989898;
   --gray-light: #ccc;
-  --nav-offset: 5rem;
+  --nav-offset: 5.25rem;
   --font: "Google Sans", "Product Sans", Roboto, system-ui, sans-serif;
 }
 
@@ -458,6 +458,12 @@ html:has(.image-viewer[open]) {
 
   .contact .slide-headline {
     font-size: clamp(2rem, 7vw, 2.45rem);
+  }
+}
+
+@media (max-width: 23rem) {
+  :root {
+    --nav-offset: 6rem;
   }
 }
 

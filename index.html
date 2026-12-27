@@ -12,7 +12,7 @@
   <meta property="og:description" content="Projetos em Android, web, IA local e desenvolvimento de jogos em Godot.">
   <meta property="og:url" content="https://otavio-esteves.github.io/otavio-esteves/">
   <meta property="og:image" content="https://otavio-esteves.github.io/otavio-esteves/assets/projects/wave-jabuticabeiras.webp">
-  <meta property="og:image:alt" content="Gol vermelho visto de trás na Rua das Jabuticabeiras, diante de uma faixa de pedestres.">
+  <meta property="og:image:alt" content="Gol vermelho na Rua das Jabuticabeiras, com vista para a baía.">
   <link rel="canonical" href="https://otavio-esteves.github.io/otavio-esteves/">
   <link rel="stylesheet" href="styles.css">
   <script src="portfolio.js" defer></script>
@@ -24,7 +24,7 @@
     "url": "https://otavio-esteves.github.io/otavio-esteves/",
     "jobTitle": "Desenvolvedor de software",
     "sameAs": ["https://github.com/otavio-esteves"],
-    "knowsAbout": ["Kotlin", "Android", "Laravel", "Godot", "Inteligência artificial local", "Automação de processos"]
+    "knowsAbout": ["Kotlin", "Android", "Laravel", "C++", "Godot", "Inteligência artificial local", "Automação de processos"]
   }
   </script>
 </head>
@@ -55,7 +55,7 @@
     <section class="section-view" id="sobre" aria-labelledby="sobre-titulo">
       <h2 class="slide-headline" id="sobre-titulo">Sobre</h2>
       <p class="slide-desc">Desenvolvimento de software com foco em arquitetura, automação, aplicações web e Android e inteligência artificial local.</p>
-      <p class="slide-details">Sou formado em Análise e Desenvolvimento de Sistemas pelo Instituto Federal de Goiás (IFG). Nos meus projetos, também exploro desenvolvimento de jogos em Godot.</p>
+      <p class="slide-details">Sou formado em Análise e Desenvolvimento de Sistemas pelo Instituto Federal de Goiás (IFG). Também desenvolvo jogos em Godot e C++.</p>
       <div class="slide-actions">
         <a class="action-link" href="#projetos">Ver projetos</a>
       </div>
@@ -66,22 +66,46 @@
         <h2 class="slide-headline" id="projetos-titulo">Projetos</h2>
         <nav aria-label="Projetos em destaque">
           <ul class="project-index" role="list">
+            <li><a href="#questions">Questions</a></li>
             <li><a href="#contracts">Contracts</a></li>
             <li><a href="#news">News</a></li>
             <li><a href="#tasks">Tasks</a></li>
             <li><a href="#finances">Finances</a></li>
             <li><a href="#orion">O.R.I.O.N.</a></li>
             <li><a href="#wave">Wave</a></li>
+            <li><a href="#wave-native">Wave Native</a></li>
+            <li><a href="#patience">Paciência</a></li>
           </ul>
         </nav>
       </header>
+
+      <article class="project" id="questions">
+        <div class="project-copy">
+          <h3 class="project-title">Questions</h3>
+          <p class="slide-stack">Laravel · Livewire · Tailwind · PostgreSQL</p>
+          <p class="slide-desc">Plataforma de estudos com treinos e simulados.</p>
+          <p class="slide-details">Reúne questões do ENEM, da OAB, da CNH e de concursos. No treino, a correção aparece após cada resposta. No simulado, é possível escolher o tempo e a quantidade de questões e conferir o resultado ao final.</p>
+          <div class="slide-actions">
+            <a class="action-link" href="https://github.com/otavio-esteves/questions">GitHub / Questions</a>
+            <a class="action-link" href="https://debian.tail2cf92e.ts.net/questions/provas">Ver provas</a>
+          </div>
+        </div>
+        <div class="gallery">
+          <figure>
+            <a href="assets/projects/questions.webp" aria-label="Ampliar seleção de provas do Questions">
+              <img src="assets/projects/questions.webp" alt="Lista de cinco edições do ENEM, de 2020 a 2025, com opções de inglês e espanhol." width="1152" height="720" loading="lazy">
+            </a>
+            <figcaption>Seleção de provas do ENEM</figcaption>
+          </figure>
+        </div>
+      </article>
 
       <article class="project" id="contracts">
         <div class="project-copy">
           <h3 class="project-title">Contracts</h3>
           <p class="slide-stack">Laravel · Livewire · MySQL</p>
           <p class="slide-desc">Colaboração em um sistema de gestão de contratos.</p>
-          <p class="slide-details">O sistema reúne cadastro, acompanhamento de vigência, aditivos, histórico de auditoria e relatórios exportáveis.</p>
+          <p class="slide-details">O sistema acompanha a vigência de contratos e atas de registro de preços. Permite emitir aditivos em Word ou PDF e revisar as tarjas em documentos assinados.</p>
           <div class="slide-actions">
             <a class="action-link" href="https://github.com/valdir-fernando/Contracts">GitHub / Contracts</a>
           </div>
@@ -121,17 +145,17 @@
           <h3 class="project-title">Tasks</h3>
           <p class="slide-stack">Laravel · Livewire · PostgreSQL · Docker</p>
           <p class="slide-desc">Gestão de demandas por equipe e categoria.</p>
-          <p class="slide-details">Organiza tarefas, checklists e relatórios. Os casos de uso ficam em uma camada própria, com a interface em Livewire e a persistência via Eloquent.</p>
+          <p class="slide-details">Cada equipe tem uma biblioteca de documentos e recebe alertas sobre tarefas em atraso. Ao criar uma tarefa, a equipe pode editar uma cópia do checklist padrão da categoria.</p>
           <div class="slide-actions">
             <a class="action-link" href="https://github.com/otavio-esteves/Tasks">GitHub / Tasks</a>
           </div>
         </div>
         <div class="gallery">
           <figure>
-            <a href="assets/projects/tasks.webp" aria-label="Ampliar captura do painel do Tasks">
-              <img src="assets/projects/tasks.webp" alt="Painel do Tasks com tarefas, categorias e status de uma equipe de demonstração." width="1152" height="720" loading="lazy">
+            <a href="assets/projects/tasks.webp" aria-label="Ampliar grade de tarefas do Tasks">
+              <img src="assets/projects/tasks.webp" alt="Grade de tarefas da equipe de operações e manutenção com prazos, responsáveis e status." width="1152" height="720" loading="lazy">
             </a>
-            <figcaption>Painel da equipe · Dados de demonstração</figcaption>
+            <figcaption>Grade de tarefas · Dados de demonstração</figcaption>
           </figure>
         </div>
       </article>
@@ -161,7 +185,7 @@
           <h3 class="project-title">O.R.I.O.N.</h3>
           <p class="slide-stack">Kotlin · Room · llama.cpp · Android Binder</p>
           <p class="slide-desc">Assistente pessoal experimental para Android.</p>
-          <p class="slide-details">Inclui voz sob demanda, memória no aparelho e organização de tarefas. A inferência local via llama.cpp está em fase de qualificação.</p>
+          <p class="slide-details">Integra o atalho de assistente do Android e permite criar tarefas por voz com confirmação do usuário. A inferência local via llama.cpp está em fase de qualificação.</p>
           <div class="slide-actions">
             <a class="action-link" href="https://github.com/otavio-esteves/O.R.I.O.N">GitHub / O.R.I.O.N.</a>
             <a class="action-link" href="https://github.com/otavio-esteves/O.R.I.O.N/blob/main/docs/qualification/F5-RuntimeGate.md">Qualificação da inferência</a>
@@ -181,19 +205,60 @@
         <div class="project-copy">
           <h3 class="project-title">Wave</h3>
           <p class="slide-stack">Godot · GDScript · Jolt</p>
-          <p class="slide-desc">Jogo de direção arcade em uma cidade brasileira fictícia.</p>
-          <p class="slide-details">A Rua das Jabuticabeiras reúne padaria, oficina, sobrados e vista para a serra. O Gol tem câmera de cabine, e a Vila das Figueiras reúne provas contra o relógio.</p>
+          <p class="slide-desc">Jogo de direção com um Gol 1000 de 1993.</p>
+          <p class="slide-details">O jogador pode praticar manobras no pátio ou descer a Rua das Jabuticabeiras até a curva da baía. Na câmera de cabine, é possível olhar pelo vidro traseiro ao dar ré.</p>
           <div class="slide-actions">
             <a class="action-link" href="https://github.com/otavio-esteves/Wave">GitHub / Wave</a>
-            <a class="action-link" href="https://github.com/otavio-esteves/Wave/blob/7e777a63610943402e89e92397e240ae41ec9ee9/docs/development-results/2026-11-22/baixada-do-arroio/README.md">Vila das Figueiras</a>
+            <a class="action-link" href="https://github.com/otavio-esteves/Wave/blob/main/docs/rua-das-jabuticabeiras.mp4">Vídeo da descida</a>
           </div>
         </div>
         <div class="gallery">
           <figure>
             <a href="assets/projects/wave-jabuticabeiras.webp" aria-label="Ampliar captura da Rua das Jabuticabeiras">
-              <img src="assets/projects/wave-jabuticabeiras.webp" alt="Gol vermelho visto de trás, junto à faixa de pedestres e ao comércio da Rua das Jabuticabeiras." width="1152" height="720" loading="lazy">
+              <img src="assets/projects/wave-jabuticabeiras.webp" alt="Gol vermelho na descida da Rua das Jabuticabeiras, ao lado de um hortifrúti e com vista para a baía." width="1152" height="720" loading="lazy">
             </a>
-            <figcaption>Gol 1000 na Rua das Jabuticabeiras</figcaption>
+            <figcaption>Curva da baía · Rua das Jabuticabeiras</figcaption>
+          </figure>
+        </div>
+      </article>
+
+      <article class="project" id="wave-native">
+        <div class="project-copy">
+          <h3 class="project-title">Wave Native</h3>
+          <p class="slide-stack">C++20 · Filament · SDL3 · Jolt</p>
+          <p class="slide-desc">Nova implementação do Wave em C++ para Linux.</p>
+          <p class="slide-details">O pátio de manobras permite testar a tração dianteira, a suspensão e as colisões do Gol 1000. Na cabine, o motorista acompanha a velocidade no painel e usa três retrovisores funcionais.</p>
+          <div class="slide-actions">
+            <a class="action-link" href="https://github.com/otavio-esteves/wave-native">GitHub / Wave Native</a>
+            <a class="action-link" href="https://github.com/otavio-esteves/wave-native/blob/main/docs/planning/GOL_25.md">Evolução do Gol</a>
+          </div>
+        </div>
+        <div class="gallery">
+          <figure>
+            <a href="assets/projects/wave-native.webp" aria-label="Ampliar captura do Gol no Wave Native">
+              <img src="assets/projects/wave-native.webp" alt="Vista baixa da dianteira e da lateral do Gol vermelho com os faróis acesos no pátio." width="1152" height="720" loading="lazy">
+            </a>
+            <figcaption>Gol 1000 no pátio de manobras</figcaption>
+          </figure>
+        </div>
+      </article>
+
+      <article class="project" id="patience">
+        <div class="project-copy">
+          <h3 class="project-title">Paciência</h3>
+          <p class="slide-stack">HTML · CSS · JavaScript · Kotlin · WebView</p>
+          <p class="slide-desc">Paciência Klondike para navegador e Android.</p>
+          <p class="slide-details">O jogo funciona offline e salva a partida no dispositivo. É possível virar uma ou três cartas por vez, escolher entre três temas e jogar com toque, mouse ou teclado.</p>
+          <div class="slide-actions">
+            <a class="action-link" href="https://github.com/otavio-esteves/patience">GitHub / Paciência</a>
+          </div>
+        </div>
+        <div class="gallery">
+          <figure>
+            <a href="assets/projects/patience.webp" aria-label="Ampliar partida de Paciência">
+              <img src="assets/projects/patience.webp" alt="Sete colunas de cartas sobre a mesa verde, com o monte à esquerda e quatro espaços para os naipes à direita." width="1152" height="720" loading="lazy">
+            </a>
+            <figcaption>Início de partida · Tema Mar</figcaption>
           </figure>
         </div>
       </article>
@@ -201,8 +266,10 @@
       <div class="more-projects">
         <h3>Outros projetos</h3>
         <ul class="other-projects" role="list">
+          <li><a href="https://github.com/otavio-esteves/Cine">Cine</a><span>Vídeo sob demanda com catálogo, busca, painel editorial e reprodução HLS.</span></li>
+          <li><a href="https://github.com/otavio-esteves/sex-calendar">Calendário Sexual</a><span>App Android com histórico local, estatísticas e backups protegidos por senha.</span></li>
           <li><a href="https://github.com/otavio-esteves/languages">Idiomas</a><span>App de inglês com trilha de leitura e escrita em desenvolvimento.</span></li>
-          <li><a href="https://github.com/otavio-esteves/ruptura">Ruptura</a><span>Jogo de ação 2D em pixel art com uma missão jogável.</span></li>
+          <li><a href="https://github.com/otavio-esteves/ruptura">Ruptura</a><span>Jogo de ação 2D em pixel art com a missão Cinzas e um corredor de combate.</span></li>
         </ul>
         <a class="action-link" href="https://github.com/otavio-esteves?tab=repositories">Todos os repositórios</a>
       </div>
@@ -215,7 +282,7 @@
       <dl class="stack-grid">
         <div><dt>Backend &amp; Web</dt><dd>PHP, Laravel, Livewire, Vue, PostgreSQL</dd></div>
         <div><dt>Android &amp; IA local</dt><dd>Kotlin, Jetpack Compose, Room, Ollama</dd></div>
-        <div><dt>Jogos</dt><dd>Godot, GDScript</dd></div>
+        <div><dt>Jogos</dt><dd>Godot, GDScript, C++, Filament, Jolt</dd></div>
         <div><dt>Engenharia &amp; Ambiente</dt><dd>Linux, Docker, Git</dd></div>
       </dl>
     </section>
