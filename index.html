@@ -4,15 +4,15 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Otávio Esteves — Software, Automação e IA Local</title>
-  <meta name="description" content="Portfólio de Otávio Esteves. Aplicações Android e web, automação, IA local e desenvolvimento de jogos em Godot.">
+  <meta name="description" content="Portfólio de Otávio Esteves. Aplicações Android e web, automação, IA local e desenvolvimento de jogos em Godot e C++.">
   <meta name="author" content="Otávio Esteves">
   <meta name="theme-color" content="#000000">
   <meta property="og:type" content="website">
   <meta property="og:title" content="Otávio Esteves — Software, Automação e IA Local">
-  <meta property="og:description" content="Projetos em Android, web, IA local e desenvolvimento de jogos em Godot.">
+  <meta property="og:description" content="Projetos em Android, web, IA local e desenvolvimento de jogos em Godot e C++.">
   <meta property="og:url" content="https://otavio-esteves.github.io/otavio-esteves/">
-  <meta property="og:image" content="https://otavio-esteves.github.io/otavio-esteves/assets/projects/wave-jabuticabeiras.webp">
-  <meta property="og:image:alt" content="Gol vermelho na Rua das Jabuticabeiras, com vista para a baía.">
+  <meta property="og:image" content="https://otavio-esteves.github.io/otavio-esteves/assets/projects/wave-native.webp">
+  <meta property="og:image:alt" content="Gol 1000 vermelho com os faróis acesos no pátio de manobras do Wave.">
   <link rel="canonical" href="https://otavio-esteves.github.io/otavio-esteves/">
   <link rel="stylesheet" href="styles.css">
   <script src="portfolio.js" defer></script>
@@ -67,13 +67,13 @@
         <nav aria-label="Projetos em destaque">
           <ul class="project-index" role="list">
             <li><a href="#questions">Questions</a></li>
+            <li><a href="#cinne">Cinne</a></li>
             <li><a href="#contracts">Contracts</a></li>
             <li><a href="#news">News</a></li>
             <li><a href="#tasks">Tasks</a></li>
             <li><a href="#finances">Finances</a></li>
             <li><a href="#orion">O.R.I.O.N.</a></li>
             <li><a href="#wave">Wave</a></li>
-            <li><a href="#wave-native">Wave Native</a></li>
             <li><a href="#patience">Paciência</a></li>
           </ul>
         </nav>
@@ -96,6 +96,26 @@
               <img src="assets/projects/questions.webp" alt="Lista de cinco edições do ENEM, de 2020 a 2025, com opções de inglês e espanhol." width="1152" height="720" loading="lazy">
             </a>
             <figcaption>Seleção de provas do ENEM</figcaption>
+          </figure>
+        </div>
+      </article>
+
+      <article class="project" id="cinne">
+        <div class="project-copy">
+          <h3 class="project-title">Cinne</h3>
+          <p class="slide-stack">Laravel · PostgreSQL · Redis · HLS</p>
+          <p class="slide-desc">Plataforma de vídeo sob demanda para filmes, séries e curtas.</p>
+          <p class="slide-details">O público pode buscar títulos, salvar favoritos e assistir à programação contínua da Cinne TV. No painel editorial, a equipe organiza temporadas e episódios, gerencia legendas e agenda publicações.</p>
+          <div class="slide-actions">
+            <a class="action-link" href="https://github.com/otavio-esteves/Cine">GitHub / Cinne</a>
+          </div>
+        </div>
+        <div class="gallery">
+          <figure>
+            <a href="assets/projects/cinne.webp" aria-label="Ampliar captura do catálogo do Cinne">
+              <img src="assets/projects/cinne.webp" alt="Página inicial do Cinne com o filme Estação das Orquídeas em destaque, sinopse e opções para assistir ou ver detalhes." width="1152" height="720" loading="lazy">
+            </a>
+            <figcaption>Estação das Orquídeas · Catálogo de demonstração</figcaption>
           </figure>
         </div>
       </article>
@@ -204,38 +224,17 @@
       <article class="project" id="wave">
         <div class="project-copy">
           <h3 class="project-title">Wave</h3>
-          <p class="slide-stack">Godot · GDScript · Jolt</p>
-          <p class="slide-desc">Jogo de direção com um Gol 1000 de 1993.</p>
-          <p class="slide-details">O jogador pode praticar manobras no pátio ou descer a Rua das Jabuticabeiras até a curva da baía. Na câmera de cabine, é possível olhar pelo vidro traseiro ao dar ré.</p>
-          <div class="slide-actions">
-            <a class="action-link" href="https://github.com/otavio-esteves/Wave">GitHub / Wave</a>
-            <a class="action-link" href="https://github.com/otavio-esteves/Wave/blob/main/docs/rua-das-jabuticabeiras.mp4">Vídeo da descida</a>
-          </div>
-        </div>
-        <div class="gallery">
-          <figure>
-            <a href="assets/projects/wave-jabuticabeiras.webp" aria-label="Ampliar captura da Rua das Jabuticabeiras">
-              <img src="assets/projects/wave-jabuticabeiras.webp" alt="Gol vermelho na descida da Rua das Jabuticabeiras, ao lado de um hortifrúti e com vista para a baía." width="1152" height="720" loading="lazy">
-            </a>
-            <figcaption>Curva da baía · Rua das Jabuticabeiras</figcaption>
-          </figure>
-        </div>
-      </article>
-
-      <article class="project" id="wave-native">
-        <div class="project-copy">
-          <h3 class="project-title">Wave Native</h3>
           <p class="slide-stack">C++20 · Filament · SDL3 · Jolt</p>
-          <p class="slide-desc">Nova implementação do Wave em C++ para Linux.</p>
+          <p class="slide-desc">Jogo de direção em C++ para Linux.</p>
           <p class="slide-details">O pátio de manobras permite testar a tração dianteira, a suspensão e as colisões do Gol 1000. Na cabine, o motorista acompanha a velocidade no painel e usa três retrovisores funcionais.</p>
           <div class="slide-actions">
-            <a class="action-link" href="https://github.com/otavio-esteves/wave-native">GitHub / Wave Native</a>
+            <a class="action-link" href="https://github.com/otavio-esteves/wave-native">GitHub / Wave</a>
             <a class="action-link" href="https://github.com/otavio-esteves/wave-native/blob/main/docs/planning/GOL_25.md">Evolução do Gol</a>
           </div>
         </div>
         <div class="gallery">
           <figure>
-            <a href="assets/projects/wave-native.webp" aria-label="Ampliar captura do Gol no Wave Native">
+            <a href="assets/projects/wave-native.webp" aria-label="Ampliar captura do Gol no Wave">
               <img src="assets/projects/wave-native.webp" alt="Vista baixa da dianteira e da lateral do Gol vermelho com os faróis acesos no pátio." width="1152" height="720" loading="lazy">
             </a>
             <figcaption>Gol 1000 no pátio de manobras</figcaption>
@@ -263,15 +262,8 @@
         </div>
       </article>
 
-      <div class="more-projects">
-        <h3>Outros projetos</h3>
-        <ul class="other-projects" role="list">
-          <li><a href="https://github.com/otavio-esteves/Cine">Cine</a><span>Vídeo sob demanda com catálogo, busca, painel editorial e reprodução HLS.</span></li>
-          <li><a href="https://github.com/otavio-esteves/sex-calendar">Calendário Sexual</a><span>App Android com histórico local, estatísticas e backups protegidos por senha.</span></li>
-          <li><a href="https://github.com/otavio-esteves/languages">Idiomas</a><span>App de inglês com trilha de leitura e escrita em desenvolvimento.</span></li>
-          <li><a href="https://github.com/otavio-esteves/ruptura">Ruptura</a><span>Jogo de ação 2D em pixel art com a missão Cinzas e um corredor de combate.</span></li>
-        </ul>
-        <a class="action-link" href="https://github.com/otavio-esteves?tab=repositories">Todos os repositórios</a>
+      <div class="slide-actions">
+        <a class="action-link" href="https://github.com/otavio-esteves?tab=repositories">Ver todos os repositórios</a>
       </div>
     </section>
 

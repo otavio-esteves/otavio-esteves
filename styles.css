@@ -228,8 +228,7 @@ main > section,
 }
 
 .action-link:hover,
-.project-index a:hover,
-.other-projects a:hover {
+.project-index a:hover {
   color: var(--gray-mid);
 }
 
@@ -358,34 +357,9 @@ html:has(.image-viewer[open]) {
   max-height: 100%;
 }
 
-.more-projects {
-  padding-block: 3rem 4rem;
-}
-
-.more-projects h3 {
-  font-size: 1.5rem;
-}
-
-.other-projects {
-  display: grid;
-  grid-template-columns: repeat(2, minmax(0, 1fr));
-  gap: 1.5rem;
-  max-width: 43rem;
-  margin: 1.4rem auto 2rem;
-  padding: 0;
-  list-style: none;
-}
-
-.other-projects a {
-  text-decoration: underline;
-  text-underline-offset: .3em;
-}
-
-.other-projects span {
-  display: block;
-  margin-top: .45rem;
-  color: var(--gray-light);
-  font-size: .95rem;
+.projects > .slide-actions {
+  margin-top: 0;
+  padding-bottom: 4rem;
 }
 
 .stack-grid {
@@ -451,7 +425,6 @@ html:has(.image-viewer[open]) {
 }
 
 @media (max-width: 34rem) {
-  .other-projects,
   .stack-grid {
     grid-template-columns: 1fr;
   }
