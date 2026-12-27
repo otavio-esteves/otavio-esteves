@@ -1,3 +1,22 @@
+const themeToggle = document.querySelector('.theme-toggle');
+const themeColor = document.querySelector('meta[name="theme-color"]');
+const root = document.documentElement;
+
+themeToggle.setAttribute('aria-pressed', root.dataset.theme === 'light');
+themeToggle.hidden = false;
+themeToggle.addEventListener('click', () => {
+  const light = root.dataset.theme !== 'light';
+  root.dataset.theme = light ? 'light' : 'dark';
+  themeToggle.setAttribute('aria-pressed', light);
+  themeColor.content = light ? '#ffffff' : '#000000';
+
+  try {
+    localStorage.setItem('portfolio-theme', root.dataset.theme);
+  } catch {
+    // A troca continua disponível durante a visita.
+  }
+});
+
 const typedWord = document.querySelector('#typed-word');
 const motion = window.matchMedia('(prefers-reduced-motion: reduce)');
 const terms = ['software', 'automação', 'android', 'sistemas locais', 'café'];

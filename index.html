@@ -7,6 +7,16 @@
   <meta name="description" content="Portfólio de Otávio Esteves. Aplicações Android e web, automação, IA local e desenvolvimento de jogos em Godot e C++.">
   <meta name="author" content="Otávio Esteves">
   <meta name="theme-color" content="#000000">
+  <script>
+    try {
+      if (localStorage.getItem('portfolio-theme') === 'light') {
+        document.documentElement.dataset.theme = 'light';
+        document.querySelector('meta[name="theme-color"]').content = '#ffffff';
+      }
+    } catch {
+      // O navegador pode bloquear o acesso ao armazenamento local.
+    }
+  </script>
   <meta property="og:type" content="website">
   <meta property="og:title" content="Otávio Esteves — Software, Automação e IA Local">
   <meta property="og:description" content="Projetos em Android, web, IA local e desenvolvimento de jogos em Godot e C++.">
@@ -40,6 +50,7 @@
         <li><a href="#experiencia">experiência</a></li>
         <li><a href="#contato">contato</a></li>
       </ul>
+      <button class="theme-toggle" type="button" aria-label="Tema claro" aria-pressed="false" title="Alternar entre claro e escuro" hidden></button>
     </nav>
   </header>
 
