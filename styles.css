@@ -123,11 +123,20 @@ a {
 
 .theme-toggle::before {
   content: "";
-  width: 1.1rem;
-  height: 1.1rem;
-  border: 1.5px solid currentColor;
+  width: 1.35rem;
+  height: 1.35rem;
   border-radius: 50%;
-  background: linear-gradient(to right, currentColor 50%, transparent 50%);
+  background: currentColor;
+  mask:
+    radial-gradient(circle, transparent 3.5px, black 4px 5px, transparent 5.5px),
+    repeating-conic-gradient(from -5deg, black 0deg 10deg, transparent 10deg 45deg) intersect,
+    radial-gradient(circle, transparent 6.5px, black 7px);
+}
+
+.theme-toggle[aria-pressed="true"]::before {
+  width: 1.15rem;
+  height: 1.15rem;
+  mask: radial-gradient(circle at 75% 25%, transparent 52%, black 56%);
 }
 
 .theme-toggle:hover,
